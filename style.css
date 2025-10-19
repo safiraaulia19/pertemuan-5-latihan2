@@ -1,0 +1,69 @@
+h1 {
+    text-align: center;
+    color: white;
+}
+
+body {
+    background-image: linear-gradient(to left top, rgb(193, 59, 255), rgb(120, 120, 255)); 
+    color: black; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    min-height: 100vh;
+}
+
+#itemForm {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15)
+}
+
+#itemInput {
+    max-width: 100%;
+    width: 90%;
+    padding: 10px;
+    border-color: lightgrey;
+}
+#itemInput:focus {
+    border-color: blue;
+    box-shadow: 0 0 0 3px blue;
+}
+
+#tombol {
+    background-color: blue;
+    color: white; 
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease
+}
+
+#tombol:hover {
+    background-color: rgb(95, 95, 255);
+}
+
+#errorMessage{
+    color:red;
+    font-size: small;
+    margin-top: 6px;
+    text-align: left;
+}
+
+#daftar {
+    list-style: none;
+    padding: 0;
+    color: white;
+    font-size: large;
+}
+
+#itemInput.invalid {
+    border-color: red !important;
+}
+
+#itemInput.Valid {
+    border-color: rgb(0, 255, 0) !important;
+}
